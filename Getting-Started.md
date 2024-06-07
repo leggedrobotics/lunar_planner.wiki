@@ -1,5 +1,3 @@
-# Getting Started
-
 This page provides instructions on how to get started with the Lunar Planner tool. It covers the installation process and basic usage.
 
 ## Installation
