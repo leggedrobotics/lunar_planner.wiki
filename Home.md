@@ -7,7 +7,6 @@ Welcome to the Lunar Planner Wiki! This wiki provides detailed information and g
 1. [Getting Started](https://github.com/leggedrobotics/lunar_planner/wiki/Getting-Started)
    - Installation
    - Usage
-   - Citation
 
 2. [Downloading Map Data](https://github.com/leggedrobotics/lunar_planner/wiki/Downloading-Map-Data)
    - Using QuickMap
@@ -16,16 +15,15 @@ Welcome to the Lunar Planner Wiki! This wiki provides detailed information and g
    - Analyzing the Downloaded File
 
 3. [Optional Scripts for Map Preprocessing](https://github.com/leggedrobotics/lunar_planner/wiki/Optional-Scripts-for-Map-Preprocessing)
-   - Merging Scientific Layers
+   - Merging Scientific Interesting Layers
    - Creating Hand-Labeled Scientific Interests
-   - Applying Gradients to Maps
+   - Applying Gradients to Binary Maps
 
 4. [Adding Further Maps and Robot Files](https://github.com/leggedrobotics/lunar_planner/wiki/Adding-Further-Maps-and-Robot-Files)
-   - Understanding Config Map Parameters
-   - Specifying Layer Types and Filenames
-   - Describing Layers
-   - Loading Specific Layers
-   - Special Remarks for Image Type
+   - Understanding Map Config Structure
+   - Specifying Layer Entries
+   - Understanding Robot Config Structure
+   - Modifying Energy and Risk Cost Function, Robot Limits and Hard Constraints
 
 ## Additional Resources
 
