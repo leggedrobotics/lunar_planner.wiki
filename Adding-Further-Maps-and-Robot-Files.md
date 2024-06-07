@@ -64,7 +64,7 @@ To adapt this function for your robot:
 ### Physical Value Conversion: get_physical_values_from_cost()
 
 The get_physical_values_from_cost() function calculates the physical values (total energy and risk) from the energy and risk costs. It uses equations 13-15 from the referenced paper.
-This function should work as-is for most robots, but you can modify it if needed based on your specific requirements.
+This function should work as-is for most robots if the same E_star and R_star calculation is applied. Otherwise please change equations 13 and 14 accordingly.
 
 ### Robot Limits: robot_limits()
 
