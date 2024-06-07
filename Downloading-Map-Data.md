@@ -9,21 +9,21 @@ Open the QuickMap website at [https://quickmap.lroc.asu.edu](https://quickmap.lr
 1. Choose the Lunar Globe view from the available options.
 2. Navigate to the region of interest on the lunar surface.
 
-![Lunar Globe View](images/go_to_roi.png)
+<img src="https://github.com/leggedrobotics/lunar_planner/assets/153094227/352c2d57-a317-4e21-a09e-bdd9e736b5f9" width="800">
 
 #### Step 3: Select Bounding Box
 
 1. Go to the Draw & Query Tool in QuickMap.
 2. Select the Bounding Box option and draw a polygon on the image.
 
-![Draw & Query Tool](images/draw_and_query.png)
+<img src="https://github.com/leggedrobotics/lunar_planner/assets/153094227/b47e57db-2de6-4b3e-9a47-3a8b7d51bb02" width="800">
 
 #### Step 4: Analyze Layers
 
 1. Go to the Layers section in QuickMap.
 2. Analyze which layers will be relevant for your mission planning.
 
-![Layers Section](images/analyse_layers.png)
+<img src="https://github.com/leggedrobotics/lunar_planner/assets/153094227/d0ce5bb5-bc51-4e33-b86f-c8cadcc7970f" width="800">
 
 #### Step 5: Choose Layers and Download
 
@@ -36,7 +36,7 @@ Open the QuickMap website at [https://quickmap.lroc.asu.edu](https://quickmap.lr
    - Rock Abundance
 4. Click on the download button and download the GeoTIFF file.
 
-![Download Dialog](images/choose_layers.png)
+<img src="https://github.com/leggedrobotics/lunar_planner/assets/153094227/11949e69-9ff1-41c3-bb34-92bb258b8376" width="800">
 
 #### Step 6: Analyze Downloaded GeoTIFF File
 
