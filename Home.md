@@ -14,7 +14,7 @@ Welcome to the Lunar Planner Wiki! This wiki provides detailed information and g
    - Downloading the GeoTIFF File
    - Analyzing the Downloaded File
 
-3. [Optional Scripts for Map Preprocessing](https://github.com/leggedrobotics/lunar_planner/wiki/Optional-Scripts-for-Map-Preprocessing)
+3. [Optional Scripts for Map Preprocessing](https://github.com/leggedrobotics/lunar_planner/wiki/Scripts-for-Map-Preprocessing-(Optional))
    - Merging Scientific Interesting Layers
    - Creating Hand-Labeled Scientific Interests
    - Applying Gradients to Binary Maps
